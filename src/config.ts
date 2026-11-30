@@ -171,7 +171,7 @@ export interface Project {
   title: string;
   client?: string;
   category: "WordPress" | "E-commerce" | "Web App" | "Mobile App" | "Automation" | "Cybersecurity" | "DevOps";
-  label: "Client project" | "Personal project" | "Lab / demo project";
+  label?: "Client project" | "Personal project" | "Lab / demo project";
   description: string;
   tech: string[];
   year?: string;
@@ -194,25 +194,20 @@ export const PROJECTS: Project[] = [
   {
     id: "snort-console",
     category: "Cybersecurity",
-    label: "Lab / demo project",
     title: "Snort Web Console",
-    client: "Internal / security lab",
     year: "2026",
-    description: "A web console on top of Snort 3. Turn on protections from a rule library, write custom rules that Snort itself validates, deploy with automatic rollback, watch alerts live with spike detection, get AI explanations of alerts, and run a sensor inline as an IPS that can drop traffic from a blocklist.",
+    description: "A security management platform built around Snort 3, providing centralized rule management, custom rule validation, automated deployment with rollback, and real-time threat monitoring. Includes AI-powered alert explanations and inline IPS capabilities for active traffic protection.",
     tech: ["Go", "PostgreSQL", "React", "Docker", "Snort 3", "Caddy (TLS)"],
-    result: "655 automated tests passing; IDS verified on a real Snort 3 sensor; IPS mode verified in a lab on virtual links.",
+    result: "655 automated tests passing. IDS verified on a real Snort 3 sensor; IPS mode verified in a controlled lab environment.",
     liveUrl: "https://52-62-100-22.sslip.io/",
     videoUrl: "",
   },
-  // TODO(owner): confirm client name/label and refine the description before publishing.
   {
     id: "bullbear-wordpress",
     category: "WordPress",
-    label: "Client project",
     title: "BullBear Institute",
-    client: "BullBear Institute",
     year: "2026",
-    description: "A company website for BullBear Institute, highlighting its truck dispatching services and helping prospective clients learn about the business.",
+    description: "A professional WordPress website for BullBear Institute, showcasing its truck dispatching services, business offerings, and key information to help prospective clients understand and connect with the company.",
     tech: [],
     liveUrl: "https://next.bullbearinstitute.com/",
     videoUrl: "",
@@ -221,10 +216,9 @@ export const PROJECTS: Project[] = [
   {
     id: "ecommerce-store",
     category: "E-commerce",
-    label: "Personal project",
-    title: "Online Store",
+    title: "Pak Shop",
     year: "2026",
-    description: "Full-stack online store web application.",
+    description: "An e-commerce platform designed to provide customers with a smooth online shopping experience, from browsing products to placing orders.",
     tech: ["React", "Node.js"],
     liveUrl: "https://my-e-commerce-z5c4.onrender.com/",
     videoUrl: "",
@@ -232,9 +226,9 @@ export const PROJECTS: Project[] = [
   {
     id: "mdcat-hub",
     category: "Web App",
-    label: "Personal project",
     title: "MDCAT Hub",
-    description: "Preparing for the MDCAT should not depend on paid subscriptions or guesswork. I built MDCAT Hub to give students one clean, reliable place to study Biology, Chemistry, Physics, English, and Logical Reasoning at their own pace. Every question goes through review before going live and links back to its textbook or past paper reference, helping students trust what they learn. Inside the app, learners can revisit weak chapters, take a daily challenge, join weekly mocks, and test themselves in friendly or ranked battles. Alongside the student side, I designed mobile friendly reviewer and admin portals for approving submissions, editing reported questions with version history, importing question banks by CSV, and managing community moderation.",
+    year: "2026",
+    description: "An educational platform helping students prepare for the MDCAT through organized study materials, practice questions, daily challenges, weekly mock exams, and competitive quizzes. Includes dedicated reviewer and admin portals for question management, content verification, CSV imports, and community moderation.",
     tech: [],
     liveUrl: "https://mdcat-hub-eight.vercel.app/",
   },

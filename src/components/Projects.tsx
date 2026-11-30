@@ -55,18 +55,17 @@ export function Projects() {
               <span className="project-art-label">{project.category}{project.year && ` / ${project.year}`}</span>
             </div>
             <div className="project-body">
-              <div className="project-meta">
-                {project.client && <span>{project.client}</span>}
-                <div className="project-badges">
-                  <span className="project-label">{project.label}</span>
-                  {project.isSample && <span className="sample-badge">{COPY.projects.sampleBadge}</span>}
+              {(project.client || project.label || project.isSample) && (
+                <div className="project-meta">
+                  {project.client && <span>{project.client}</span>}
+                  <div className="project-badges">
+                    {project.label && <span className="project-label">{project.label}</span>}
+                    {project.isSample && <span className="sample-badge">{COPY.projects.sampleBadge}</span>}
+                  </div>
                 </div>
-              </div>
+              )}
               <h3>{project.title}</h3>
               <p>{project.description}</p>
-              {project.tech.length > 0 && (
-                <div className="tags">{project.tech.map((tech) => <span key={tech}>{tech}</span>)}</div>
-              )}
               {project.result && <p className="project-result">{project.result}</p>}
               {(project.liveUrl || isYouTubeUrl(project.videoUrl)) && (
                 <div className="project-actions">
