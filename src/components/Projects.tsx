@@ -64,7 +64,9 @@ export function Projects() {
               </div>
               <h3>{project.title}</h3>
               <p>{project.description}</p>
-              <div className="tags">{project.tech.map((tech) => <span key={tech}>{tech}</span>)}</div>
+              {project.tech.length > 0 && (
+                <div className="tags">{project.tech.map((tech) => <span key={tech}>{tech}</span>)}</div>
+              )}
               {project.result && <p className="project-result">{project.result}</p>}
               {(project.liveUrl || isYouTubeUrl(project.videoUrl)) && (
                 <div className="project-actions">
