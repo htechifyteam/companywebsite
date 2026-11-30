@@ -7,7 +7,7 @@ export const BRAND = {
   email: "htechifyteam@gmail.com",
   whatsapp: "923346467325", // country code + number, no "+" or spaces
   linkedin: "https://www.linkedin.com/company/htech",
-  instagram: "https://www.instagram.com/htech",
+  instagram: "https://www.instagram.com/htechify/",
   facebook: "https://www.facebook.com/htech",
 };
 
