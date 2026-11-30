@@ -4,8 +4,8 @@ import type { IconName } from "./components/Icon";
 
 export const BRAND = {
   name: "HTechify",
-  email: "hello@htechify.com",
-  whatsapp: "920000000000", // country code + number, no "+" or spaces
+  email: "htechifyteam@gmail.com",
+  whatsapp: "923346467325", // country code + number, no "+" or spaces
   linkedin: "https://www.linkedin.com/company/htech",
   instagram: "https://www.instagram.com/htech",
   facebook: "https://www.facebook.com/htech",

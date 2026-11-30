@@ -52,7 +52,7 @@ export function Projects() {
           <article className="card project-card" key={project.id}>
             <div className="project-art" aria-hidden="true">
               <span className="project-art-mark"><Icon name={CATEGORY_ICONS[project.category]} size={36} /></span>
-              <span className="project-art-label">{project.category}{project.year && ` / ${project.year}`}</span>
+              <span className="project-art-label">{project.category}</span>
             </div>
             <div className="project-body">
               {(project.client || project.label || project.isSample) && (
