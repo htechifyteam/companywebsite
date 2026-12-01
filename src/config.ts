@@ -194,6 +194,15 @@ const SAMPLE_PROJECTS: Project[] = import.meta.env.DEV ? [
 // Only list work you really built. Set label honestly (Client / Personal / Lab). To add a project: copy a block, fill the fields, paste the YouTube link into videoUrl. Add each new real project here and delete matching samples.
 export const PROJECTS: Project[] = [
   {
+    id: "ai-voice-document-assistant",
+    category: "Web App",
+    title: "AI Voice & Document Assistant",
+    year: "2026",
+    description: "A hands-free AI assistant for private documents, live web search, Gmail, and Google Calendar. Its user-scoped Corrective/Self-RAG pipeline retrieves relevant sections and verifies answers for factual grounding.",
+    tech: ["FastAPI", "LangGraph", "Firebase Firestore", "BAAI/bge-small-en-v1.5"],
+    liveUrl: "https://ai-assistant-nine-weld.vercel.app/",
+  },
+  {
     id: "snort-console",
     category: "Cybersecurity",
     title: "Snort Web Console",
