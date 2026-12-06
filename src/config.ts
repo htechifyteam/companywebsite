@@ -8,7 +8,7 @@ export const BRAND = {
   whatsapp: "923346467325", // country code + number, no "+" or spaces
   linkedin: "https://www.linkedin.com/company/htech",
   instagram: "https://www.instagram.com/htechify/",
-  facebook: "https://www.facebook.com/htech",
+  facebook: "https://www.facebook.com/profile.php?id=61596780827916",
 };
 
 export const LOCATION = {
