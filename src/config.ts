@@ -18,7 +18,7 @@ export const LOCATION = {
   lat: 33.740535,
   lng: 72.796513,
   approximate: true,
-  hours: "Mon-Fri, 10:00-18:00 (PKT)",
+  hours: "Mon-Sun, 7:00 AM-11:00 PM (PKT)",
 };
 
 export const COPY = {

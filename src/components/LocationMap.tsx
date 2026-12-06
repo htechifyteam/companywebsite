@@ -1,10 +1,6 @@
-import { useState } from "react";
 import { LOCATION } from "../config";
-import { Icon } from "./Icon";
 
 export function LocationMap() {
-  const [mapLoaded, setMapLoaded] = useState(false);
-
   if (LOCATION.lat === 0 && LOCATION.lng === 0) return null;
 
   const { lat, lng, approximate } = LOCATION;
@@ -20,7 +16,6 @@ export function LocationMap() {
           <h3>Find us</h3>
           <p className="location-address">{LOCATION.addressText}</p>
           {LOCATION.hours && <p className="location-hours">{LOCATION.hours}</p>}
-          {approximate && <p className="location-note">Approximate location, message us for the exact address</p>}
         </div>
         <div className="location-actions">
           <a className="btn" href={directionsUrl} target="_blank" rel="noopener noreferrer">
@@ -31,22 +26,14 @@ export function LocationMap() {
           </a>
         </div>
       </div>
-      {mapLoaded ? (
-        <iframe
-          className="location-map-frame"
-          src={src}
-          title="HTechify office location map"
-          loading="lazy"
-          referrerPolicy="no-referrer"
-          style={{ width: "100%", height: "var(--location-map-height)", border: 0, borderRadius: "var(--radius)" }}
-        />
-      ) : (
-        <div className="location-map-placeholder">
-          <Icon name="mapPin" size={32} />
-          <p>{LOCATION.addressText}</p>
-          <button className="btn" type="button" onClick={() => setMapLoaded(true)}>Load map</button>
-        </div>
-      )}
+      <iframe
+        className="location-map-frame"
+        src={src}
+        title="HTechify office location map"
+        loading="eager"
+        referrerPolicy="no-referrer"
+        style={{ width: "100%", height: "var(--location-map-height)", border: 0, borderRadius: "var(--radius)" }}
+      />
     </article>
   );
 }
