@@ -1,6 +1,7 @@
 import { useRef, useState, type ChangeEvent, type FormEvent } from "react";
 import { BRAND, COPY } from "../config";
 import { Icon } from "./Icon";
+import { LocationMap } from "./LocationMap";
 
 const { contact: content } = COPY;
 
@@ -147,6 +148,7 @@ export function Contact() {
           })}
         </div>
       </div>
+      <LocationMap />
     </section>
   );
 }

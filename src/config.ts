@@ -11,6 +11,16 @@ export const BRAND = {
   facebook: "https://www.facebook.com/htech",
 };
 
+export const LOCATION = {
+  name: "HTechify Office",
+  addressText: "Gulistan Colony, Wah Cantt, Pakistan",
+  // Google Maps > press and hold on the spot > the numbers at the top are lat, lng.
+  lat: 33.740535,
+  lng: 72.796513,
+  approximate: true,
+  hours: "Mon-Fri, 10:00-18:00 (PKT)",
+};
+
 export const COPY = {
   navigation: ["Services", "Process", "Projects", "Reviews", "Why us", "FAQ", "Contact"],
   hero: {

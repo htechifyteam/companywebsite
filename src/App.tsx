@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
-import { BRAND, COPY, VISIBLE_PROJECTS, VISIBLE_REVIEWS } from "./config";
+import { BRAND, COPY, LOCATION, VISIBLE_PROJECTS, VISIBLE_REVIEWS } from "./config";
 import { Hero } from "./components/Hero";
 import { Nav } from "./components/Nav";
 
@@ -73,6 +73,21 @@ export default function App() {
           }}
         />
       )}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            name: BRAND.name,
+            url: window.location.origin,
+            address: LOCATION.addressText,
+            email: BRAND.email,
+            telephone: `+${BRAND.whatsapp}`,
+            sameAs: [`https://wa.me/${BRAND.whatsapp}`],
+          }),
+        }}
+      />
       <Nav sections={sections} />
       <main>
         <Hero hasProjects={sections.projects} />

@@ -1,4 +1,4 @@
-import { BRAND, COPY } from "../config";
+import { BRAND, COPY, LOCATION } from "../config";
 
 export function Footer() {
   return (
@@ -6,6 +6,7 @@ export function Footer() {
       <div className="footer-word" aria-hidden="true">
         {BRAND.name}
       </div>
+      {LOCATION.addressText && <p className="footer-address">{LOCATION.addressText}</p>}
       <div className="footer-row">
         <span>
           © {new Date().getFullYear()} {BRAND.name}. {COPY.footer.rights}
